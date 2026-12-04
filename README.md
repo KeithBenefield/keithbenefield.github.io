@@ -1,3 +1,7 @@
 # keithbenefield.github.io
 
 Showcase site for KCB Solutions. Plain hand-written HTML and CSS, no build step.
+
+The page itself carries the copyright: Copyright © 2026 KCB Solutions. All rights reserved.
+
+Screenshots live in `images/`. The Project Tracker bot-onboarding image is a design preview, not a shipped screen.

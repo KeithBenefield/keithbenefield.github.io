@@ -20,8 +20,9 @@ h2{font-size:24px;margin:0 0 12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
 .card h3{margin:0 0 6px;font-size:19px}
-.shot{margin-top:14px;aspect-ratio:16/10;border:2px dashed #b9c0ca;border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:14px;padding:12px;background:#f4f5f2}
+.shot{margin:14px 0 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#0f141a}
+.shot img{display:block;width:100%;height:auto;vertical-align:middle}
+.shot figcaption{margin:0;padding:8px 10px 9px;background:var(--card);color:var(--muted);font-size:13px;line-height:1.4;border-top:1px solid var(--line)}
 ul.plain{padding-left:20px}
 ul.plain li{margin-bottom:10px}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
-.todo{background:#fff4d6;border:1px solid #e8c766;padding:1px 6px;border-radius:4px;font-size:14px}
